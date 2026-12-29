@@ -34,5 +34,5 @@ SCORE_THRESHOLD = 0.60
 
 # LLM (Groq)
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
-LLM_MODEL = os.getenv("LLM_MODEL", "openai/gpt-oss-20b")      # répond aux questions
-JUDGE_MODEL = os.getenv("JUDGE_MODEL", "openai/gpt-oss-120b")  # note les réponses (RAGAS)
+LLM_MODEL = os.getenv("LLM_MODEL", "openai/gpt-oss-20b")
+JUDGE_MODEL = os.getenv("JUDGE_MODEL", "openai/gpt-oss-120b")
