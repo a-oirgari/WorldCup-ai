@@ -1,0 +1,12 @@
+[
+  {
+    "question": "When are single yellow cards cancelled during the final competition?",
+    "reference": "Single yellow cards in the final competition are cancelled after both the group stage and the quarter-finals.",
+    "answerable": true
+  },
+  {
+    "question": "How do I cook couscous?",
+    "reference": "I cannot answer this question from the available information in the FIFA World Cup 26 Regulations.",
+    "answerable": false
+  }
+]
